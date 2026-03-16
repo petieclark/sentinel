@@ -1,0 +1,35 @@
+# Sentinel Configuration
+
+# LLM Settings
+llm:
+  endpoint: "http://localhost:1234/v1"
+  model: "gpt-oss-20b-mlx"  # 20B local model - fast inference
+  temperature: 0.7
+  max_tokens: 4000
+  timeout: 120  # seconds
+
+# Agent Settings
+agent:
+  max_steps: 15
+  enable_reflection: true
+  verbose: true
+
+# API Keys (all optional - free tier APIs)
+api_keys:
+  fred: ""  # Get free key at https://fred.stlouisfed.org/docs/api/api_key.html
+  alpha_vantage: ""  # Free tier: https://www.alphavantage.co/support/#api-key
+
+# SEC EDGAR Settings
+sec:
+  user_agent: "Sentinel Financial Agent petie@petieclark.com"
+
+# Output Settings
+output:
+  reports_dir: "~/Projects/sentinel/reports"
+  save_intermediate: false  # Save intermediate step results
+  format: "markdown"
+
+# Web UI Settings
+web:
+  host: "0.0.0.0"
+  port: 8500

@@ -1,0 +1,23 @@
+[project]
+name = "sentinel"
+version = "0.1.0"
+description = "Autonomous financial research agent using local LLMs and free APIs"
+requires-python = ">=3.10"
+dependencies = [
+    "yfinance>=0.2.37",
+    "openai>=1.12.0",
+    "pyyaml>=6.0",
+    "rich>=13.7.0",
+    "requests>=2.31.0",
+    "pandas>=2.2.0",
+    "numpy>=1.26.0",
+    "fastapi>=0.109.0",
+    "uvicorn>=0.27.0",
+]
+
+[project.scripts]
+sentinel = "sentinel.__main__:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
